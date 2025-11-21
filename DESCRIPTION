@@ -2,11 +2,12 @@ Package: AnchorRegression
 Type: Package
 Title: Perform AnchorRegression
 Version: 0.1.3
-Author: Simon Zimmermann
-Maintainer: Simon Zimmermann <zimmersi@hu-berlin.de>
-Description: Performs AnchorRegression proposed by Rothenhäusler et al. 2020. 
-    The code is adapted from the original paper repository. (<https://github.com/rothenhaeusler/anchor-regression>)
-    The code was developed independently from the authors of the paper. 
+Authors@R: 
+  person(given = "Simon", 
+    family = "Zimmermann", 
+    role = c("aut", "cre"), 
+    email = "zimmersi@hu-berlin.de")
+Description: Performs AnchorRegression proposed by Rothenhäusler et al. 2020.  The code is adapted from the original paper repository. (<https://github.com/rothenhaeusler/anchor-regression>) The code was developed independently from the authors of the paper. 
 License: MIT + file LICENSE
 URL: https://github.com/simzim96/AnchorRegression
 BugReports: https://github.com/simzim96/AnchorRegression/issues
@@ -17,7 +18,7 @@ Imports:
     selectiveInference (>= 1.0.0),
     mgcv (>= 1.0)
 Encoding: UTF-8
-RoxygenNote: 7.1.1
+RoxygenNote: 7.3.3
 Suggests: 
     knitr,
     rmarkdown,
